@@ -1,0 +1,6 @@
+{
+  "name": "RIT AI",
+  "description": "AI chatbot assistant for Rajeev Institute of Technology, Hassan, Karnataka — answering queries on admissions, departments, placements, facilities, and VTU academics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

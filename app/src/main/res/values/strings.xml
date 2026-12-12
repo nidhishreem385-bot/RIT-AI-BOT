@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">RIT AI</string>
+    <string name="college_full_name">Rajeev Institute of Technology</string>
+    <string name="college_location">Hassan, Karnataka • VTU Affiliated</string>
+    <string name="welcome_title">Ask anything about RIT Hassan</string>
+    <string name="welcome_subtitle">Admissions, B.E. &amp; PG programs, placements, campus life, hostels, transport, or VTU exam help—answered instantly like ChatGPT.</string>
+    <string name="composer_placeholder">Ask about RIT Hassan, admissions, courses...</string>
+    <string name="new_chat">New Chat</string>
+    <string name="campus_guide">Campus Guide</string>
+    <string name="chat_history">Recent Chats</string>
+    <string name="no_chats_yet">No saved conversations yet.\nStart asking about RIT Hassan!</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied to clipboard</string>
+    <string name="action_share">Share</string>
+    <string name="action_regenerate">Regenerate</string>
+    <string name="action_attach_image">Attach campus circular or photo</string>
+    <string name="action_send">Send message</string>
+    <string name="action_stop">Stop generating</string>
+    <string name="action_open_drawer">Open menu</string>
+    <string name="action_delete_chat">Delete chat</string>
+    <string name="action_clear_attachment">Remove attached image</string>
+    <string name="retry">Retry</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="cd_campus_banner">Illustration of Rajeev Institute of Technology campus in Hassan, Karnataka</string>
+    <string name="cd_ai_avatar">RIT AI Assistant emblem</string>
+    <string name="cd_attached_image">Attached photo preview</string>
+    <string name="disclaimer_note">AI answers may vary for live dates &amp; fees. Verify official updates at rithassan.ac.in</string>
+    <string name="thinking_status">RIT AI is thinking…</string>
+</resources>
